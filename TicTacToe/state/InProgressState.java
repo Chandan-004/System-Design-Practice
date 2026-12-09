@@ -4,9 +4,6 @@ import enums.*;
 import exceptions.*;
 import game.*;
 import models.*;
-import observer.*;
-import state.*;
-import strategy.*;
 
 
 public class InProgressState implements GameState {
