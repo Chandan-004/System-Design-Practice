@@ -10,10 +10,10 @@ import game.*;
 public class TicTacToeSystem {
     private static volatile TicTacToeSystem instance;
     private Game game;
-    private final Scoreboard scoreboard; // The system now manages a scoreboard
+    private final ScoreBoard scoreboard; // The system now manages a scoreboard
 
     private TicTacToeSystem() {
-        this.scoreboard = new Scoreboard(); // Create the scoreboard on initialization
+        this.scoreboard = new ScoreBoard(); // Create the scoreboard on initialization
     }
 
     public static synchronized TicTacToeSystem getInstance() {
@@ -44,7 +44,7 @@ public class TicTacToeSystem {
             if (game.getWinner() != null) {
                 System.out.println("Winner: " + game.getWinner().getName());
             }
-        } catch (InvalidMoveException e) {
+        } catch (InvalidMoveExceptions e) {
             System.out.println("Error: " + e.getMessage());
         }
     }

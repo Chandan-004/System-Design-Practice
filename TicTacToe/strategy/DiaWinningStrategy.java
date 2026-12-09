@@ -11,17 +11,17 @@ public class DiaWinningStrategy implements WinnigStrategy {
                 mainDiaWin=false;
                 break;
             }
-            if(mainDiaWin) return true;
         }
+        if(mainDiaWin) return true;
 
-        boolean antiDiaWin=false;
+        boolean antiDiaWin=true;
         for(int i=0; i<board.getSize(); i++){
             if(board.getCell(i, board.getSize()-1-i).getSymbol() != player.getSymbol()){
                 antiDiaWin=false;
                 break;
             }
-            if(antiDiaWin) return true;
         }
+        if(antiDiaWin) return true;
 
         return false;
     }

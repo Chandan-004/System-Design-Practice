@@ -32,11 +32,12 @@ public class Game extends GameSubject{
                             new ColWinningStrategy(), 
                             new DiaWinningStrategy()
                             );
+    }
         
         public void makeMove(Player player, int row, int col){
-            state.handlemMove(this, player, row, col);
+            state.handleMove(this, player, row, col);
         }
-        public boolean checkwWinner(Player player){
+        public boolean checkWinner(Player player){
             for(WinnigStrategy strategies : winnigStrategies){
                 if(strategies.checkWinner(board, player)) return true;
             }
@@ -57,8 +58,6 @@ public class Game extends GameSubject{
         if (status != GameStatus.IN_PROGRESS) {
             notifyObservers();
         }
-    
-}
     }
 }
 

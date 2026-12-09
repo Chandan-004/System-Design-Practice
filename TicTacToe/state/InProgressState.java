@@ -13,7 +13,7 @@ public class InProgressState implements GameState {
     @Override
     public void handleMove(Game game, Player player, int row, int col) {
         if (game.getCurrentPlayer() != player) {
-            throw new InvalidMoveException("Not your turn!");
+            throw new InvalidMoveExceptions("Not your turn!");
         }
 
         // Place the piece on the board
